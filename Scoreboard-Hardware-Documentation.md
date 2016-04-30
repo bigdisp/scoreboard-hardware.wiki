@@ -1,1 +1,1 @@
-* Feature list: [Feature list](Feature list)
+* [Feature list](Feature list)
