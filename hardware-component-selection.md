@@ -15,9 +15,9 @@
 ### PCB-housing
 * Waterproof boxes are to expensive (10€)
 * So 3D-printed boxes made of ABS were chosen with elring "Dirko sealing compound" since big sealing rings are expensive and we have a little bit of that stuff here. Later we can try silicone sealing. Maybe that's possible since the silicone is surrounded by ABS (no direct UV-light).
-* 
+* For cost reasons all cables are connected via cable glands.
 
-### Wire
+### Wiring
 * For the connection between the LED-strips and the controller boxes we chose a PU-cable with 4x0.5mm².
 * The wire will be fixed by cable clamps.
 
