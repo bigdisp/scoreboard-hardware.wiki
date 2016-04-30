@@ -4,3 +4,4 @@
 * readable at direct sunlight
 * black board for a better contrast (better readableness)
 * readable at a distance of 100m
+* low-budget project
