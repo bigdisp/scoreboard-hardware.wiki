@@ -23,4 +23,6 @@
 
 ### PCB
 * The bus between the main controller and the uCs I2C will be used since the multi processor communication UART-mode needs 9-bit-frames and for example a Raspberry Pi doesn't support this by default. Additionally with I2C clients have the chance to signalize when they're busy.
+* Since the Raspberry Pi I2C runs at 3.3V, the uC should run at 3.3V.
+* The PCB needs 12V to power the LEDs.
 
