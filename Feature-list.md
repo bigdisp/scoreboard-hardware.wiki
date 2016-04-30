@@ -6,3 +6,4 @@
 * readable at a distance of 100m
 * low-budget project
 * brightness adaption via ambient light sensor
+* time/temperature information when not used as scoreboard
