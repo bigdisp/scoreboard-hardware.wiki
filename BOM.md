@@ -1,4 +1,5 @@
-_---do not edit (generated page)---_`
+_---do not edit (generated page)---_
+
 | quantity cat. | cat. | subcategory | quantity | total quantity | part |
 |---------------|-------------|-------------|----------|----------------|---------------------------------------------------------------------------------------------------------------------|
 | 4 | uC | PCB |  | 0 | PCB-components |
